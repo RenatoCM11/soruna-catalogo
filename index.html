@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soruna | Skincare Coreano en Perú — Catálogo K-Beauty</title>
+  <meta name="description" content="Tienda de skincare coreano auténtico en Perú. Descubre SKIN1004, ISOI, Centellian24, Celimax, Nineless, Round Lab y Derma:B con precios en Soles (S/) y pedido directo por WhatsApp.">
+  <meta property="og:title" content="Soruna — Skincare Coreano en Perú">
+  <meta property="og:description" content="Catálogo curado de K-Beauty con stock en Perú, guía de uso paso a paso y pedidos directos por WhatsApp.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f1d1a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23faf7f2' font-family='Georgia,serif' font-size='36' font-weight='600'%3ES%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Información de envíos">
+    Envíos a Lima y todo el Perú · <strong>Envío gratis desde <span id="announcementFreeShipping">S/ 199</span></strong> · Cosmética coreana 100% original
+  </div>
+
+  <!-- Header & Sticky Navigation -->
+  <header class="sticky-top">
+    <nav id="mainNavbar" class="navbar navbar-expand-lg soruna-navbar" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand p-0" href="#inicio" aria-label="Soruna Inicio">
+          <span class="brand-wordmark">
+            <span class="brand-wordmark__name">SORUNA</span>
+            <span class="brand-wordmark__sub">K-Beauty Perú</span>
+          </span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <button
+            id="navSearchTrigger"
+            type="button"
+            class="btn-icon-ghost d-none d-sm-inline-flex"
+            aria-label="Ir al buscador del catálogo"
+            title="Buscar productos"
+          >
+            <i class="bi bi-search"></i>
+          </button>
+
+          <button
+            id="navCartBtn"
+            type="button"
+            class="btn-cart-trigger"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#cartOffcanvas"
+            aria-controls="cartOffcanvas"
+          >
+            <i class="bi bi-bag" aria-hidden="true"></i>
+            <span class="d-none d-sm-inline">Carrito</span>
+            <span id="navCartSubtotal" class="d-none d-md-inline tabular-nums opacity-75">S/ 0.00</span>
+            <span id="navCartCount" class="cart-count-badge tabular-nums" aria-live="polite">0</span>
+          </button>
+
+          <button
+            class="navbar-toggler border-0 shadow-none px-2"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Abrir menú"
+          >
+            <i class="bi bi-list fs-4"></i>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2 justify-content-center" id="navbarNav">
+          <ul class="navbar-nav gap-lg-1 mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link soruna-nav-link" href="#catalogo">Catálogo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link soruna-nav-link" href="#rutina">Rutina Coreana</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link soruna-nav-link" href="#envios">Envíos y Pagos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6">
+            <span class="section-eyebrow">Skincare coreano auténtico · Perú</span>
+            <h1 class="hero-title">
+              Tu ritual coreano de piel <em>luminosa</em>, directo a casa.
+            </h1>
+            <p class="hero-lead">
+              Selección curada de fórmulas dermatológicas importadas de Seúl para cada tipo de piel. Filtra según tu necesidad, revisa el modo de uso paso a paso y coordina tu pedido al instante por WhatsApp.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#catalogo" class="btn-soruna-primary">
+                Explorar catálogo
+                <i class="bi bi-arrow-down-short fs-5" aria-hidden="true"></i>
+              </a>
+              <a id="heroWhatsappConsult" href="#" target="_blank" rel="noopener noreferrer" class="btn-soruna-outline">
+                <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                Asesoría de rutina
+              </a>
+            </div>
+
+            <div class="hero-metrics" aria-label="Garantías de Soruna">
+              <div>
+                <span class="hero-metric__value">100%</span>
+                <span class="hero-metric__label">Originales de Corea</span>
+              </div>
+              <div>
+                <span class="hero-metric__value">24 h</span>
+                <span class="hero-metric__label">Delivery en Lima</span>
+              </div>
+              <div>
+                <span class="hero-metric__value">Yape · Plin</span>
+                <span class="hero-metric__label">Envíos a todo el Perú</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-media-frame">
+              <img
+                src="assets/img/hero-soruna.jpg"
+                alt="Selección minimalista de sérums y cremas de skincare coreano Soruna sobre piedra travertino"
+                width="1200"
+                height="900"
+                fetchpriority="high"
+              >
+              <div class="hero-caption-strip">
+                <div>
+                  <strong class="d-block">Curaduría K-Beauty con stock en Lima</strong>
+                  <span class="text-muted">SKIN1004 · ISOI · Centellian24 · Celimax · Nineless · Round Lab · Derma:B</span>
+                </div>
+                <span class="fw-semibold text-nowrap" style="color: var(--soruna-sage);">S/ · Perú</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Catalog Section -->
+    <section id="catalogo" class="catalog-section" aria-labelledby="catalogHeading">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-2 mb-4">
+          <div>
+            <span class="section-eyebrow mb-2">Catálogo interactivo</span>
+            <h2 id="catalogHeading" class="section-heading mb-0">Encuentra tu fórmula ideal</h2>
+          </div>
+          <p id="resultsCounter" class="text-muted small mb-0 tabular-nums" aria-live="polite">
+            Cargando catálogo...
+          </p>
+        </div>
+
+        <!-- Search & Filter Toolbar -->
+        <div class="filter-panel" role="search" aria-label="Filtros del catálogo">
+          <div class="row g-3 align-items-end">
+            <div class="col-12 col-lg-5">
+              <label for="searchInput" class="filter-label">Buscar producto o ingrediente</label>
+              <div class="search-input-wrap">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <input
+                  id="searchInput"
+                  type="search"
+                  class="form-control soruna-input has-icon"
+                  placeholder="Ej. Centella, protector solar, niacinamida, COSRX..."
+                  autocomplete="off"
+                >
+                <button
+                  id="clearSearchBtn"
+                  type="button"
+                  class="search-clear-btn d-none"
+                  aria-label="Limpiar búsqueda"
+                >
+                  <i class="bi bi-x-lg small"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2">
+              <label for="brandFilter" class="filter-label">Marca</label>
+              <select id="brandFilter" class="form-select soruna-select" aria-label="Filtrar por marca">
+                <option value="todas">Todas las marcas</option>
+              </select>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2">
+              <label for="categoryFilter" class="filter-label">Paso / Categoría</label>
+              <select id="categoryFilter" class="form-select soruna-select" aria-label="Filtrar por categoría">
+                <option value="todas">Todas</option>
+              </select>
+            </div>
+
+            <div class="col-12 col-md-4 col-lg-3">
+              <label for="sortSelect" class="filter-label">Ordenar por</label>
+              <select id="sortSelect" class="form-select soruna-select" aria-label="Ordenar productos">
+                <option value="destacados">Destacados primero</option>
+                <option value="precio-asc">Precio: menor a mayor</option>
+                <option value="precio-desc">Precio: mayor a menor</option>
+                <option value="nombre-asc">Nombre: A – Z</option>
+              </select>
+            </div>
+          </div>
+
+          <hr class="my-3 opacity-25">
+
+          <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3">
+            <div>
+              <span class="filter-label mb-2">Filtrar por tipo de piel</span>
+              <div id="skinTypeFilters" class="skin-chips-wrap" role="group" aria-label="Filtros por tipo de piel">
+                <!-- Populated dynamically from productos.json -->
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-3 flex-shrink-0">
+              <div class="form-check form-switch mb-0">
+                <input class="form-check-input" type="checkbox" role="switch" id="inStockOnly">
+                <label class="form-check-label small fw-medium" for="inStockOnly">Solo en stock</label>
+              </div>
+
+              <button id="resetFiltersBtn" type="button" class="btn-reset-filters d-none">
+                Limpiar filtros
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Catalog Loading / Error / Grid -->
+        <div id="catalogError" class="alert alert-warning d-none rounded-4 p-4" role="alert">
+          <h3 class="h5 mb-2"><i class="bi bi-exclamation-triangle me-2"></i>No se pudo cargar <code>productos.json</code></h3>
+          <p class="mb-0 small">
+            Si abriste este archivo directamente desde tu carpeta local (<code>file://</code>), el navegador bloquea la lectura de archivos JSON por seguridad. Ábrelo usando un servidor local (por ejemplo <code>npx serve</code>, Live Server en VS Code) o publícalo en GitHub Pages.
+          </p>
+        </div>
+
+        <div id="productsGrid" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4" aria-live="polite">
+          <!-- Loading Skeletons -->
+          <div class="col"><div class="skeleton-card"></div></div>
+          <div class="col"><div class="skeleton-card"></div></div>
+          <div class="col"><div class="skeleton-card"></div></div>
+          <div class="col"><div class="skeleton-card"></div></div>
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="empty-state-box d-none">
+          <i class="bi bi-search fs-2 text-muted d-block mb-2"></i>
+          <h3 class="h4 mb-2">No encontramos productos con esos filtros</h3>
+          <p class="text-muted small mb-3">
+            Prueba cambiando el tipo de piel, la marca o limpia la búsqueda para ver todo el catálogo disponible.
+          </p>
+          <button id="emptyResetBtn" type="button" class="btn-soruna-outline py-2 px-4">
+            Ver todos los productos
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Step Korean Routine Quick Guide -->
+    <section id="rutina" class="routine-section" aria-labelledby="routineHeading">
+      <div class="container">
+        <div class="row align-items-end mb-4 g-3">
+          <div class="col-lg-7">
+            <span class="section-eyebrow mb-2">Guía Soruna</span>
+            <h2 id="routineHeading" class="section-heading mb-0">La rutina coreana esencial en 4 pasos</h2>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <p class="text-muted small mb-0">
+              Haz clic en cualquier paso para filtrar directamente el catálogo por esa etapa.
+            </p>
+          </div>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3">
+          <div class="col">
+            <button type="button" class="routine-step-card" data-filter-category="Limpiador">
+              <span class="routine-step-card__num">01</span>
+              <h3 class="routine-step-card__title">Doble Limpieza</h3>
+              <p class="routine-step-card__desc">
+                Disuelve protector solar y maquillaje con aceite limpiador, luego limpia suavemente con espuma de pH balanceado.
+              </p>
+              <span class="routine-step-card__cta">Ver limpiadores <i class="bi bi-arrow-right"></i></span>
+            </button>
+          </div>
+
+          <div class="col">
+            <button type="button" class="routine-step-card" data-filter-category="Sérum">
+              <span class="routine-step-card__num">02</span>
+              <h3 class="routine-step-card__title">Sérum Tratante</h3>
+              <p class="routine-step-card__desc">
+                Activos concentrados como Centella Asiática, Rosa Búlgara o Retinal 0.1% para calmar, iluminar y renovar la piel.
+              </p>
+              <span class="routine-step-card__cta">Ver sérums <i class="bi bi-arrow-right"></i></span>
+            </button>
+          </div>
+
+          <div class="col">
+            <button type="button" class="routine-step-card" data-filter-category="Hidratante">
+              <span class="routine-step-card__num">03</span>
+              <h3 class="routine-step-card__title">Crema Hidratante</h3>
+              <p class="routine-step-card__desc">
+                Repara la barrera cutánea y sella los activos con fórmulas coreanas regeneradoras como Madeca Cream y Celimax.
+              </p>
+              <span class="routine-step-card__cta">Ver hidratantes <i class="bi bi-arrow-right"></i></span>
+            </button>
+          </div>
+
+          <div class="col">
+            <button type="button" class="routine-step-card" data-filter-category="Protector Solar">
+              <span class="routine-step-card__num">04</span>
+              <h3 class="routine-step-card__title">Protección Solar SPF</h3>
+              <p class="routine-step-card__desc">
+                Protege tu piel cada mañana con filtros solares coreanos SPF50+ PA++++ ligeros y sin rastro blanco.
+              </p>
+              <span class="routine-step-card__cta">Ver protectores solares <i class="bi bi-arrow-right"></i></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shipping & Payments in Peru -->
+    <section id="envios" class="shipping-section" aria-labelledby="shippingHeading">
+      <div class="container">
+        <div class="mb-4">
+          <span class="section-eyebrow mb-2">Compra simple y segura en Perú</span>
+          <h2 id="shippingHeading" class="section-heading">Envíos rápidos y atención directa</h2>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="trust-item">
+              <span class="trust-item__icon" aria-hidden="true"><i class="bi bi-truck"></i></span>
+              <h3 class="trust-item__title">Lima Metropolitana</h3>
+              <p class="trust-item__text">
+                Entregas programadas en 24 horas en distritos principales. Envío gratuito en compras desde <strong id="shippingFreeThreshold">S/ 199</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="trust-item">
+              <span class="trust-item__icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+              <h3 class="trust-item__title">Envíos a Provincias</h3>
+              <p class="trust-item__text">
+                Despachamos a todo el Perú vía Shalom u Olva Courier con empaque protegido y número de seguimiento por WhatsApp.
+              </p>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="trust-item">
+              <span class="trust-item__icon" aria-hidden="true"><i class="bi bi-shield-check"></i></span>
+              <h3 class="trust-item__title">Pagos Flexibles</h3>
+              <p class="trust-item__text">
+                Aceptamos Yape, Plin, transferencia bancaria (BCP / Interbank / BBVA) y coordinación directa de tu comprobante.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="soruna-footer">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-5">
+          <span class="brand-wordmark mb-3">
+            <span class="brand-wordmark__name">SORUNA</span>
+            <span class="brand-wordmark__sub">K-Beauty Perú</span>
+          </span>
+          <p class="mb-0" style="max-width: 24rem;">
+            Tienda peruana especializada en skincare coreano auténtico. Curaduría consciente, ingredientes nobles y acompañamiento real para tu piel.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h3 class="h6 text-white text-uppercase tracking-wide mb-3" style="font-family: var(--font-sans); letter-spacing: 0.12em;">Navegación</h3>
+          <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+            <li><a href="#catalogo">Catálogo completo</a></li>
+            <li><a href="#rutina">Guía de rutina coreana</a></li>
+            <li><a href="#envios">Envíos y medios de pago</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-4">
+          <h3 class="h6 text-white text-uppercase mb-3" style="font-family: var(--font-sans); letter-spacing: 0.12em;">Atención directa</h3>
+          <p class="mb-2">Lima, Perú · Atención de Lunes a Sábado</p>
+          <a id="footerWhatsappLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-soruna-whatsapp py-2 px-3 small">
+            <i class="bi bi-whatsapp"></i> Escribir por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 pt-3 small opacity-75">
+        <span>© <span id="currentYear"></span> Soruna Perú. Todos los derechos reservados.</span>
+        <span>Precios expresados en Soles Peruanos (S/).</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Floating Cart Bar (visible on small screens when cart has items) -->
+  <button
+    id="mobileCartBar"
+    type="button"
+    class="mobile-cart-bar d-md-none d-none"
+    data-bs-toggle="offcanvas"
+    data-bs-target="#cartOffcanvas"
+    aria-controls="cartOffcanvas"
+  >
+    <span class="d-flex align-items-center gap-2 fw-semibold small">
+      <i class="bi bi-bag-check"></i>
+      <span id="mobileCartItemsLabel">0 productos</span>
+    </span>
+    <span class="d-flex align-items-center gap-2 fw-bold small tabular-nums">
+      <span id="mobileCartTotal">S/ 0.00</span>
+      <span class="badge rounded-pill text-bg-light">Ver carrito</span>
+    </span>
+  </button>
+
+  <!-- Product Detail & Usage Modal -->
+  <div class="modal fade soruna-modal" id="productModal" tabindex="-1" aria-labelledby="productModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header border-bottom px-4 py-3">
+          <div>
+            <span id="modalBrand" class="small fw-bold text-uppercase" style="letter-spacing: 0.14em; color: var(--soruna-sage);"></span>
+            <h2 id="productModalTitle" class="modal-title h4 mb-0"></h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar detalle"></button>
+        </div>
+
+        <div class="modal-body p-4">
+          <div class="row g-4">
+            <div class="col-md-5">
+              <div class="modal-product-img-wrap mb-3">
+                <img id="modalImage" src="assets/img/relief-sun.jpg" alt="Detalle del producto Soruna">
+              </div>
+
+              <div class="d-flex flex-wrap gap-2 mb-3" id="modalMetaTags"></div>
+
+              <div>
+                <span class="filter-label mb-2">Ingredientes clave</span>
+                <div id="modalIngredients" class="d-flex flex-wrap gap-1"></div>
+              </div>
+            </div>
+
+            <div class="col-md-7 d-flex flex-column">
+              <div class="d-flex align-items-baseline justify-content-between gap-2 mb-2">
+                <div>
+                  <span id="modalPrice" class="fs-3 fw-bold tabular-nums"></span>
+                  <span id="modalOldPrice" class="price-old tabular-nums d-none"></span>
+                </div>
+                <span id="modalStockBadge" class="small fw-semibold"></span>
+              </div>
+
+              <p id="modalSummary" class="text-muted small mb-3"></p>
+
+              <div class="mb-3">
+                <span class="filter-label mb-1">Ideal para piel</span>
+                <div id="modalSkinTypes" class="d-flex flex-wrap gap-1"></div>
+              </div>
+
+              <!-- Detailed Usage Instructions -->
+              <div class="usage-box mb-4">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <h3 class="h6 mb-0 fw-bold" style="font-family: var(--font-sans);">
+                    <i class="bi bi-droplet me-1" style="color: var(--soruna-sage);"></i>
+                    Modo de uso paso a paso
+                  </h3>
+                  <span id="modalMoment" class="badge rounded-pill text-bg-light border small"></span>
+                </div>
+                <ol id="modalUsageSteps" class="usage-steps-list"></ol>
+                <div id="modalTipBox" class="soruna-tip-note d-none">
+                  <strong>Tip Soruna:</strong> <span id="modalTipText"></span>
+                </div>
+              </div>
+
+              <!-- Modal Add to Cart / Direct WhatsApp Actions -->
+              <div id="modalActionArea" class="mt-auto">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <div class="cart-qty-pill" id="modalQtyWrap" aria-label="Selector de cantidad">
+                    <button id="modalQtyMinus" type="button" aria-label="Disminuir cantidad">−</button>
+                    <span id="modalQtyValue" class="tabular-nums">1</span>
+                    <button id="modalQtyPlus" type="button" aria-label="Aumentar cantidad">+</button>
+                  </div>
+                  <button id="modalAddToCartBtn" type="button" class="btn-soruna-primary flex-grow-1 py-2">
+                    <i class="bi bi-bag-plus"></i> Agregar al carrito
+                  </button>
+                </div>
+
+                <a id="modalDirectWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-soruna-whatsapp w-100 py-2 small">
+                  <i class="bi bi-whatsapp"></i> Pedir solo este producto por WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping Cart Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end soruna-offcanvas" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header">
+      <div>
+        <h2 class="offcanvas-title h4 mb-0" id="cartOffcanvasLabel">Tu carrito Soruna</h2>
+        <span id="cartHeaderCount" class="small text-muted">0 productos</span>
+      </div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"></button>
+    </div>
+
+    <!-- Free Shipping Progress -->
+    <div id="shippingProgressBox" class="shipping-progress-box">
+      <div id="shippingProgressText">Agrega productos para calcular tu envío gratis.</div>
+      <div class="shipping-progress-track">
+        <div id="shippingProgressBar" class="shipping-progress-bar" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div class="offcanvas-body d-flex flex-column p-0">
+      <!-- Empty Cart View -->
+      <div id="cartEmptyState" class="p-4 text-center my-auto">
+        <i class="bi bi-bag fs-1 text-muted d-block mb-2"></i>
+        <h3 class="h5 mb-2">Tu carrito está vacío</h3>
+        <p class="small text-muted mb-3">
+          Agrega tus productos coreanos favoritos para generar el resumen automático de tu pedido por WhatsApp.
+        </p>
+        <button type="button" class="btn-soruna-outline py-2 px-4 small" data-bs-dismiss="offcanvas">
+          Seguir explorando
+        </button>
+      </div>
+
+      <!-- Cart Items List -->
+      <div id="cartItemsContainer" class="px-4 py-2 flex-grow-1 overflow-y-auto overflow-x-hidden d-none"></div>
+
+      <!-- Cart Checkout Footer -->
+      <div id="cartFooter" class="cart-checkout-footer d-none">
+        <div class="mb-3">
+          <button
+            class="btn btn-link p-0 small text-decoration-none fw-semibold d-flex align-items-center justify-content-between w-100"
+            style="color: var(--soruna-ink-soft);"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#orderCustomerFields"
+            aria-expanded="true"
+            aria-controls="orderCustomerFields"
+          >
+            <span>Datos para agilizar tu envío (opcional)</span>
+            <i class="bi bi-chevron-down small"></i>
+          </button>
+
+          <div class="collapse show mt-2" id="orderCustomerFields">
+            <div class="row g-2">
+              <div class="col-6">
+                <input id="customerName" type="text" class="form-control form-control-sm soruna-input" placeholder="Tu nombre">
+              </div>
+              <div class="col-6">
+                <input id="customerDistrict" type="text" class="form-control form-control-sm soruna-input" placeholder="Distrito / Ciudad">
+              </div>
+              <div class="col-12">
+                <select id="customerPayment" class="form-select form-select-sm soruna-select" aria-label="Método de pago preferido">
+                  <option value="Yape / Plin">Pago preferido: Yape / Plin</option>
+                  <option value="Transferencia bancaria">Pago preferido: Transferencia bancaria</option>
+                  <option value="Coordinar por WhatsApp">Pago preferido: Coordinar por WhatsApp</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-baseline mb-1">
+          <span class="small text-muted">Subtotal estimado</span>
+          <span id="cartSubtotal" class="fs-5 fw-bold tabular-nums">S/ 0.00</span>
+        </div>
+        <div class="d-flex justify-content-between align-items-baseline mb-3 small text-muted">
+          <span>Envío</span>
+          <span id="cartShippingEstimate">A coordinar</span>
+        </div>
+
+        <button id="whatsappOrderBtn" type="button" class="btn-soruna-whatsapp w-100 mb-2">
+          <i class="bi bi-whatsapp fs-5"></i>
+          Pedir por WhatsApp
+        </button>
+
+        <button id="clearCartBtn" type="button" class="btn btn-link btn-sm w-100 text-muted text-decoration-none">
+          Vaciar carrito
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Feedback Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1090;">
+    <div id="cartToast" class="toast soruna-toast align-items-center" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body small d-flex align-items-center gap-2">
+          <i class="bi bi-check-circle-fill" style="color: #82c496;"></i>
+          <span id="cartToastMessage">Producto agregado al carrito</span>
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Catalog & Cart Application Logic -->
+  <script src="js/app.js"></script>
+</body>
+</html>
