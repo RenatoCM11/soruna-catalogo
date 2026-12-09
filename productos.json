@@ -2,10 +2,10 @@
   "tienda": {
     "nombre": "Soruna",
     "subtitulo": "K-Beauty Perú",
-    "whatsapp": "51999999999",
+    "whatsapp": "51947172693",
     "moneda": "S/",
     "envioGratisDesde": 199,
-    "appsScriptUrl": "",
+    "appsScriptUrl": "https://script.google.com/macros/s/AKfycbx051Iz73YhSx5mlpsm3mEUd1TL3W9vuKwc0FywAUm21gwGFqvuvbk_JYxKMfJzUFMi/exec?action=catalogo",
     "usarPrecioPromo": false,
     "mensajeAsesoria": "Hola Soruna, me gustaría recibir asesoría para elegir una rutina de skincare coreano según mi tipo de piel."
   },
